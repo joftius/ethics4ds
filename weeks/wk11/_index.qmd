@@ -2,4 +2,4 @@
 
 The class works through short practice questions, starts the group project, and ends with an exercise on the hardest ethical challenge you might face early in your career.
 
-**Class:** [class sheet](weeks/wk11/class.html) ([.qmd](https://ethics4ds.com/weeks/wk11/class.qmd){download="class.qmd"})
+**Class:** [class sheet](weeks/wk11/class.html) ([.qmd](https://ethics4ds.com/weeks/wk11/class.qmd){download="class.qmd"}) · [class sheet with solutions](https://ethics4ds.com/solutions/wk11/class_solutions.html)
